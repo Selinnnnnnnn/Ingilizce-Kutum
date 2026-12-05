@@ -1,8 +1,18 @@
-# Ingilizce-Kutum
-Program sana İngilizce bir kelime soracak, sen Türkçesini yazacaksın. Yanlış cevapladığın kelime kutuya girecek. “Yanlışlarımı çalış” seçeneğinde o kelimeyi tekrar göreceksin. Doğru bilirsen kutudan çıkacak.
-Örneğin borrow sorusuna ödünç vermek yazdığını düşün. Program sana doğru cevabın ödünç almak olduğunu gösterecek ve borrow kelimesini kaydedecek. Ertesi gün programı açtığında aynı kelimeyi tekrar çalışabileceksin.
-Kodun mantığı:
-- 'kelimeler' bir sözlük. İngilizce kelimeyi kullanarak kabul edilen cevaplara ulaşıyoruz. Örneğin improve için hem geliştirmek hem iyileştirmek doğru sayılıyor.
-- 'if kelime not in kutu' aynı kelimeyi üç kez yanlış bilsen bile kutuya yalnızca bir kez ekliyor.
-- 'kutu.copy()' tekrar turunun başındaki soru listesini kopyalıyor. Böylece doğru bildiğin kelime asıl kutudan silinirken sıradaki soru atlanmıyor.
-- 'yanlislar.json' her cevaptan sonra güncelleniyor. Turun ortasında çıksan bile o ana kadarki ilerlemen kaydediliyor.
+# İngilizce Kutum
+
+İngilizce fiilleri dört şıklı sorularla çalışabileceğin bir Python terminal oyunu. Yanlış yaptığın, ipucu kullandığın veya “bilmiyorum” dediğin kelimeler tekrar kutuna girer. Bir kelimeyi yardımsız doğru bildiğinde kutudan çıkar.
+
+## Nasıl oynanır?
+
+- İngilizceden Türkçeye, Türkçeden İngilizceye veya cümlede boşluk doldurma modunu seç.
+- Şıklardan birini seçmek için A, B, C veya D yaz. İpucu için `?`, bilmiyorsan `0` gir.
+- Yanlış kutunu menüden 4 ile, karıştırdığın kelimeleri 7 ile aç.
+- Kendi kelimelerini 5 ile ekle. Sözlük havuzunu genişletmek için internete bağlıyken 6'yı seç. İndirilen kelimeleri sonraki turlarda çevrimdışı kullanabilirsin.
+- İlerleme bilgileri programla aynı klasörde JSON dosyalarına kaydedilir.
+
+## Kelime kaynağı
+
+Başlangıç kelimelerinin Türkçe karşılıkları İngilizce Wiktionary'den gelir. İsteğe bağlı sözlük güncellemesi, Türkçe Vikisözlük katkıcılarının verilerinden Kaikki ve Wiktextract aracılığıyla İngilizce fiilleri seçer. Başlangıçtaki alıştırma cümleleri proje için yazılmıştır.
+
+[Wiktionary](https://en.wiktionary.org/) · [Türkçe Vikisözlük](https://tr.wiktionary.org/) · [Kaikki veri kaynağı](https://kaikki.org/dictionary/rawdata.html) · [Sözlük metinlerinin lisansı](https://creativecommons.org/licenses/by-sa/4.0/)
+
